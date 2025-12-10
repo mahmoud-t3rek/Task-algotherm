@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Ali",   "gpa": 2.5, "age": 21, "major": "CS" },
+  { "id": 2, "name": "Mona",  "gpa": 3.9, "age": 22, "major": "IT" },
+  { "id": 3, "name": "Tarek", "gpa": 3.1, "age": 23, "major": "AI" },
+  { "id": 4, "name": "Nora",  "gpa": 3.7, "age": 20, "major": "SE" },
+  { "id": 5, "name": "Omar",  "gpa": 2.9, "age": 22, "major": "Networks" },
+  { "id": 6, "name": "Sara",  "gpa": 3.4, "age": 21, "major": "CS" },
+  { "id": 7, "name": "Youssef", "gpa": 2.8, "age": 24, "major": "Cybersecurity" },
+  { "id": 8, "name": "Hania", "gpa": 3.6, "age": 20, "major": "SE" },
+  { "id": 9, "name": "Kareem", "gpa": 3.2, "age": 23, "major": "IT" },
+  { "id": 10, "name": "Laila", "gpa": 3.8, "age": 22, "major": "AI" }
+]
